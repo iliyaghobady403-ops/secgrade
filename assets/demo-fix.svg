@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1156" height="568" viewBox="0 0 1156 568" role="img" aria-label="secgrade — copy-paste fix for Cloudflare Pages">
+<defs><linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2230"/><stop offset="1" stop-color="#161b26"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="1155" height="567" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M12.5 0.5h1131a12 12 0 0 1 12 12v22.5h-1155v-22.5a12 12 0 0 1 12-12z" fill="url(#bar)"/>
+<circle cx="22" cy="18" r="6" fill="#ff5f57"/><circle cx="42" cy="18" r="6" fill="#febc2e"/><circle cx="62" cy="18" r="6" fill="#28c840"/>
+<text x="578" y="22" fill="#8b949e" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="middle">secgrade — copy-paste fix for Cloudflare Pages</text>
+<g font-family="JetBrains Mono,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13.6">
+<text x="22.0" y="65" fill="#5ff0a8" font-weight="700" xml:space="preserve">$</text>
+<text x="38.8" y="65" fill="#c9d1d9" font-weight="700" xml:space="preserve">secgrade https://shop.example.com --fix cloudflare</text>
+<text x="22.0" y="103" fill="#c9d1d9" font-weight="700" xml:space="preserve">Copy-paste fix (cloudflare)</text>
+<text x="22.0" y="122" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">────────────────────────────────────────────────────────────</text>
+<text x="22.0" y="141" fill="#5ff0a8" font-weight="700" xml:space="preserve"># Cloudflare Pages: save as public/_headers (or use Transform Rules &gt; Modify Response Header)</text>
+<text x="22.0" y="160" fill="#5ff0a8" font-weight="700" xml:space="preserve">/*</text>
+<text x="38.8" y="179" fill="#5ff0a8" font-weight="700" xml:space="preserve">X-Frame-Options: DENY</text>
+<text x="38.8" y="198" fill="#5ff0a8" font-weight="700" xml:space="preserve">Strict-Transport-Security: max-age=63072000; includeSubDomains; preload</text>
+<text x="38.8" y="217" fill="#5ff0a8" font-weight="700" xml:space="preserve">X-Content-Type-Options: nosniff</text>
+<text x="38.8" y="236" fill="#5ff0a8" font-weight="700" xml:space="preserve">Content-Security-Policy: default-src &#x27;self&#x27;; script-src &#x27;self&#x27;; style-src &#x27;self&#x27;; img-src &#x27;self&#x27; data:; object-src &#x27;none&#x27;; base-ur</text>
+<text x="38.8" y="255" fill="#5ff0a8" font-weight="700" xml:space="preserve">Cross-Origin-Opener-Policy: same-origin</text>
+<text x="38.8" y="274" fill="#5ff0a8" font-weight="700" xml:space="preserve">Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()</text>
+<text x="38.8" y="293" fill="#5ff0a8" font-weight="700" xml:space="preserve">Referrer-Policy: strict-origin-when-cross-origin</text>
+<text x="38.8" y="312" fill="#5ff0a8" font-weight="700" xml:space="preserve">Cross-Origin-Resource-Policy: same-origin</text>
+<text x="38.8" y="331" fill="#5ff0a8" font-weight="700" xml:space="preserve">X-XSS-Protection: 0</text>
+<text x="38.8" y="350" fill="#5ff0a8" font-weight="700" xml:space="preserve">! Server</text>
+<text x="38.8" y="369" fill="#5ff0a8" font-weight="700" xml:space="preserve">! X-Powered-By</text>
+<text x="22.0" y="407" fill="#5ff0a8" font-weight="700" xml:space="preserve"># Also fix:</text>
+<text x="22.0" y="426" fill="#5ff0a8" font-weight="700" xml:space="preserve">#  - Never reflect the Origin header blindly. Keep an explicit allow-list and only send Allow-Credentials for trusted origins.</text>
+<text x="22.0" y="445" fill="#5ff0a8" font-weight="700" xml:space="preserve">#  - Renew the certificate and automate renewal (ACME / Let&#x27;s Encrypt, Cloudflare Universal SSL).</text>
+<text x="22.0" y="464" fill="#5ff0a8" font-weight="700" xml:space="preserve">#  - Redirect every http:// request to https:// with a 301/308.</text>
+<text x="22.0" y="483" fill="#5ff0a8" font-weight="700" xml:space="preserve">#  - Set cookies with: Secure; HttpOnly; SameSite=Lax (or Strict); Path=/ — prefer the __Host- prefix for session cookies.</text>
+<text x="22.0" y="502" fill="#5ff0a8" font-weight="700" xml:space="preserve">#  - Restrict issuance, e.g. CAA @ 0 issue &quot;letsencrypt.org&quot; (add every CA you use).</text>
+<text x="22.0" y="521" fill="#5ff0a8" font-weight="700" xml:space="preserve">#  - Publish DMARC and move to enforcement, e.g. TXT _dmarc &quot;v=DMARC1; p=quarantine; rua=mailto:dmarc@example.com&quot;.</text>
+<text x="22.0" y="540" fill="#5ff0a8" font-weight="700" xml:space="preserve">#  - Publish an SPF record that ends in -all, e.g. TXT @ &quot;v=spf1 include:_spf.google.com -all&quot;.</text>
+</g>
+</svg>

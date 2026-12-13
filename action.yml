@@ -1,0 +1,39 @@
+name: "secgrade"
+description: "Grade a deployed site/API (A+ to F) on security headers, CSP, cookies, CORS, TLS and DNS and fail below a minimum score"
+author: "Abzarino Security"
+branding:
+  icon: "award"
+  color: "green"
+inputs:
+  url:
+    description: "Target URL, e.g. https://example.com"
+    required: true
+  min-score:
+    description: "Fail the step when the score is below this value"
+    default: "80"
+  fix:
+    description: "Print remediation for nginx | cloudflare | cloudflare-worker | express | nextjs"
+    default: "nginx"
+outputs:
+  report:
+    description: "Path to the Markdown report"
+    value: secgrade-report.md
+runs:
+  using: "composite"
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+    - name: Install secgrade
+      shell: bash
+      run: python -m pip install --quiet "${GITHUB_ACTION_PATH}"
+    - name: Grade
+      shell: bash
+      env:
+        SG_URL: ${{ inputs.url }}
+        SG_MIN: ${{ inputs.min-score }}
+        SG_FIX: ${{ inputs.fix }}
+      run: |
+        secgrade "$SG_URL" --fix "$SG_FIX" -f markdown -o secgrade-report.md || true
+        cat secgrade-report.md >> "$GITHUB_STEP_SUMMARY"
+        secgrade "$SG_URL" --fix "$SG_FIX" --min-score "$SG_MIN"

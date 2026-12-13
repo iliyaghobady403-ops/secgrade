@@ -1,0 +1,43 @@
+{
+  "url": "https://secure.example.org/",
+  "final_url": "https://secure.example.org/",
+  "status": 200,
+  "headers": {
+    "server": "cloudflare",
+    "content-type": "text/html; charset=utf-8",
+    "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+    "content-security-policy": "default-src 'self'; script-src 'self' 'nonce-r4nd0m' 'strict-dynamic'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "permissions-policy": "camera=(), microphone=(), geolocation=()",
+    "cross-origin-opener-policy": "same-origin",
+    "cross-origin-resource-policy": "same-origin"
+  },
+  "set_cookies": [
+    "__Host-session=v; Path=/; Secure; HttpOnly; SameSite=Lax"
+  ],
+  "https_redirect": true,
+  "tls": {
+    "protocol": "TLSv1.3",
+    "not_after": "2027-03-01T00:00:00+00:00",
+    "days_left": 78,
+    "issuer": "Google Trust Services",
+    "subject": "secure.example.org",
+    "error": null
+  },
+  "dns": {
+    "domain": "example.org",
+    "spf": [
+      "v=spf1 include:_spf.google.com -all"
+    ],
+    "dmarc": [
+      "v=DMARC1; p=reject; rua=mailto:d@example.org"
+    ],
+    "caa": [
+      "0 issue \"pki.goog\""
+    ],
+    "error": null
+  },
+  "collected_at": "2026-12-13T12:00:00+00:00"
+}

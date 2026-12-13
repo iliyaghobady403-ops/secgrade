@@ -1,0 +1,42 @@
+{
+  "url": "https://shop.example.com/",
+  "final_url": "https://shop.example.com/",
+  "status": 200,
+  "headers": {
+    "server": "nginx/1.18.0 (Ubuntu)",
+    "x-powered-by": "Express",
+    "content-type": "text/html; charset=utf-8",
+    "strict-transport-security": "max-age=86400",
+    "content-security-policy": "default-src 'self' https:; script-src 'self' 'unsafe-inline' 'unsafe-eval' https:",
+    "x-xss-protection": "1; mode=block",
+    "access-control-allow-origin": "https://secgrade-probe.example",
+    "access-control-allow-credentials": "true"
+  },
+  "set_cookies": [
+    "session_id=abc123; Path=/",
+    "cart=1; Path=/; Secure; HttpOnly; SameSite=None",
+    "__Host-token=x; Secure; Path=/; Domain=shop.example.com"
+  ],
+  "https_redirect": false,
+  "cors_probe_origin": "https://secgrade-probe.example",
+  "tls": {
+    "protocol": "TLSv1.2",
+    "not_after": "2027-01-02T12:00:00+00:00",
+    "days_left": 9,
+    "issuer": "Let's Encrypt",
+    "subject": "shop.example.com",
+    "error": null
+  },
+  "dns": {
+    "domain": "example.com",
+    "spf": [
+      "v=spf1 include:_spf.mailhost.example ?all"
+    ],
+    "dmarc": [
+      "v=DMARC1; p=none; rua=mailto:dmarc@example.com"
+    ],
+    "caa": [],
+    "error": null
+  },
+  "collected_at": "2026-12-13T12:00:00+00:00"
+}

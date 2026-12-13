@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1156" height="701" viewBox="0 0 1156 701" role="img" aria-label="secgrade — insecure-shop snapshot">
+<defs><linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2230"/><stop offset="1" stop-color="#161b26"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="1155" height="700" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M12.5 0.5h1131a12 12 0 0 1 12 12v22.5h-1155v-22.5a12 12 0 0 1 12-12z" fill="url(#bar)"/>
+<circle cx="22" cy="18" r="6" fill="#ff5f57"/><circle cx="42" cy="18" r="6" fill="#febc2e"/><circle cx="62" cy="18" r="6" fill="#28c840"/>
+<text x="578" y="22" fill="#8b949e" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="middle">secgrade — insecure-shop snapshot</text>
+<g font-family="JetBrains Mono,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13.6">
+<text x="22.0" y="65" fill="#5ff0a8" font-weight="700" xml:space="preserve">$</text>
+<text x="38.8" y="65" fill="#c9d1d9" font-weight="700" xml:space="preserve">secgrade https://shop.example.com</text>
+<text x="22.0" y="103" fill="#89f0ff" font-weight="700" xml:space="preserve">◆ secgrade</text>
+<text x="114.4" y="103" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">v1.0.0  ·  web / API / TLS / DNS security posture</text>
+<text x="38.8" y="122" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">target https://shop.example.com/ · HTTP 200 · source: snapshot:examples/insecure-shop.json</text>
+<rect x="38.8" y="146.5" width="50.4" height="18" rx="3" fill="#e5374f"/>
+<text x="55.6" y="160" fill="#ffffff" font-weight="700" xml:space="preserve">F   </text>
+<text x="114.4" y="160" fill="#c9d1d9" xml:space="preserve">score </text>
+<text x="181.6" y="160" fill="#c9d1d9" font-weight="700" xml:space="preserve">0/100</text>
+<text x="240.4" y="160" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</text>
+<text x="38.8" y="198" fill="#c9d1d9" xml:space="preserve">Transport &amp; TLS            </text>
+<text x="265.6" y="198" fill="#ff7a93" font-weight="700" xml:space="preserve">✖ 2 issue(s)</text>
+<text x="38.8" y="217" fill="#c9d1d9" xml:space="preserve">Security headers           </text>
+<text x="265.6" y="217" fill="#ffe08a" font-weight="700" xml:space="preserve">✖ 10 issue(s)</text>
+<text x="38.8" y="236" fill="#c9d1d9" xml:space="preserve">Content-Security-Policy    </text>
+<text x="265.6" y="236" fill="#ffe08a" font-weight="700" xml:space="preserve">✖ 5 issue(s)</text>
+<text x="38.8" y="255" fill="#c9d1d9" xml:space="preserve">Cookies                    </text>
+<text x="265.6" y="255" fill="#ffe08a" font-weight="700" xml:space="preserve">✖ 6 issue(s)</text>
+<text x="38.8" y="274" fill="#c9d1d9" xml:space="preserve">CORS                       </text>
+<rect x="265.6" y="260.5" width="100.8" height="18" rx="3" fill="#e5374f"/>
+<text x="265.6" y="274" fill="#ffffff" font-weight="700" xml:space="preserve">✖ 1 issue(s)</text>
+<text x="38.8" y="293" fill="#c9d1d9" xml:space="preserve">DNS / e-mail               </text>
+<text x="265.6" y="293" fill="#89f0ff" font-weight="700" xml:space="preserve">✖ 3 issue(s)</text>
+<rect x="22.0" y="317.5" width="84.0" height="18" rx="3" fill="#e5374f"/>
+<text x="30.4" y="331" fill="#ffffff" font-weight="700" xml:space="preserve">CRITICAL </text>
+<text x="114.4" y="331" fill="#c9d1d9" font-weight="700" xml:space="preserve">CORS-REFLECT-CREDENTIALS  </text>
+<text x="341.2" y="331" fill="#c9d1d9" xml:space="preserve">CORS reflects any Origin and allows credentials</text>
+<text x="114.4" y="350" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">probe origin https://secgrade-probe.example was reflected with credentials — any site can read authenticated responses</text>
+<text x="1122.4" y="350" fill="#82b1ff" xml:space="preserve">→</text>
+<text x="30.4" y="369" fill="#ff7a93" font-weight="700" xml:space="preserve">HIGH     </text>
+<text x="114.4" y="369" fill="#c9d1d9" font-weight="700" xml:space="preserve">TLS-CERT-EXPIRING         </text>
+<text x="341.2" y="369" fill="#c9d1d9" xml:space="preserve">TLS certificate expires soon</text>
+<text x="114.4" y="388" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">certificate expires in 9 day(s) (2027-01-02T12:00:00+00:00)</text>
+<text x="30.4" y="407" fill="#ffe08a" font-weight="700" xml:space="preserve">MEDIUM   </text>
+<text x="114.4" y="407" fill="#c9d1d9" font-weight="700" xml:space="preserve">HTTPS-REDIRECT            </text>
+<text x="341.2" y="407" fill="#c9d1d9" xml:space="preserve">HTTP does not redirect to HTTPS</text>
+<text x="114.4" y="426" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">http:// requests are answered without a redirect to https://</text>
+<text x="30.4" y="445" fill="#ffe08a" font-weight="700" xml:space="preserve">MEDIUM   </text>
+<text x="114.4" y="445" fill="#c9d1d9" font-weight="700" xml:space="preserve">CLICKJACKING              </text>
+<text x="341.2" y="445" fill="#c9d1d9" xml:space="preserve">No clickjacking protection (X-Frame-Options / frame-ancestors)</text>
+<text x="114.4" y="464" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">pages can be framed by any site (clickjacking)</text>
+<text x="30.4" y="483" fill="#ffe08a" font-weight="700" xml:space="preserve">MEDIUM   </text>
+<text x="114.4" y="483" fill="#c9d1d9" font-weight="700" xml:space="preserve">HSTS-SHORT                </text>
+<text x="341.2" y="483" fill="#c9d1d9" xml:space="preserve">HSTS max-age is shorter than 180 days</text>
+<text x="114.4" y="502" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">max-age=86400 (1 days); use at least 31536000</text>
+<text x="509.2" y="502" fill="#82b1ff" xml:space="preserve">→ max-age=86400</text>
+<text x="30.4" y="521" fill="#ffe08a" font-weight="700" xml:space="preserve">MEDIUM   </text>
+<text x="114.4" y="521" fill="#c9d1d9" font-weight="700" xml:space="preserve">XCTO-MISSING              </text>
+<text x="341.2" y="521" fill="#c9d1d9" xml:space="preserve">X-Content-Type-Options: nosniff is missing</text>
+<text x="114.4" y="540" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">browsers may MIME-sniff responses into executable content</text>
+<text x="30.4" y="559" fill="#ffe08a" font-weight="700" xml:space="preserve">MEDIUM   </text>
+<text x="114.4" y="559" fill="#c9d1d9" font-weight="700" xml:space="preserve">CSP-UNSAFE-EVAL           </text>
+<text x="341.2" y="559" fill="#c9d1d9" xml:space="preserve">CSP allows eval()</text>
+<text x="114.4" y="578" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">script-src allows &#x27;unsafe-eval&#x27; (eval/new Function)</text>
+<text x="559.6" y="578" fill="#82b1ff" xml:space="preserve">→ default-src &#x27;self&#x27; https:; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; &#x27;unsa</text>
+<text x="30.4" y="597" fill="#ffe08a" font-weight="700" xml:space="preserve">MEDIUM   </text>
+<text x="114.4" y="597" fill="#c9d1d9" font-weight="700" xml:space="preserve">CSP-UNSAFE-INLINE         </text>
+<text x="341.2" y="597" fill="#c9d1d9" xml:space="preserve">CSP allows inline scripts</text>
+<text x="114.4" y="616" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">script-src allows &#x27;unsafe-inline&#x27; without nonces/hashes — XSS protection is void</text>
+<text x="803.2" y="616" fill="#82b1ff" xml:space="preserve">→ default-src &#x27;self&#x27; https:; script-src</text>
+<text x="30.4" y="635" fill="#ffe08a" font-weight="700" xml:space="preserve">MEDIUM   </text>
+<text x="114.4" y="635" fill="#c9d1d9" font-weight="700" xml:space="preserve">CSP-WILDCARD              </text>
+<text x="341.2" y="635" fill="#c9d1d9" xml:space="preserve">CSP allows scripts from broad sources</text>
+<text x="114.4" y="654" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">script-src allows broad sources: https:</text>
+<text x="458.8" y="654" fill="#82b1ff" xml:space="preserve">→ default-src &#x27;self&#x27; https:; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; &#x27;unsafe-eval&#x27; htt</text>
+<text x="38.8" y="673" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">… (output truncated for the screenshot)</text>
+</g>
+</svg>
