@@ -17,6 +17,9 @@
 
 <p align="center"><img src="assets/demo.svg" alt="secgrade grading an insecure shop snapshot" width="100%"></p>
 
+
+Created by [@qyyur](https://t.me/qyyur).
+
 ## Features
 
 | | |
@@ -123,3 +126,7 @@ pytest -q              # includes a live test against a local http.server
 ## License
 
 [MIT](LICENSE) © Abzarino Security
+
+## Creator
+
+Created by [@qyyur](https://t.me/qyyur) · Telegram: https://t.me/qyyur
